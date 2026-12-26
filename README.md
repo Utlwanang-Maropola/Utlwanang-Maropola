@@ -1,5 +1,9 @@
 # Hi, I'm Utlwanang Maropola
 
+<p align="center">
+  <img src="./github-developer.jpg" alt="Utlwanang - Software Developer" width="600" />
+</p>
+
 **Graduate Software Engineer | C# / .NET | Angular | SQL Server**
 
 I'm an Information Systems graduate from the University of Pretoria, interested in building reliable software products and solving practical problems through technology.
