@@ -44,5 +44,4 @@ A team-developed progressive web application for online ordering and collection 
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/) 
 - [GitHub](https://github.com/Utlwanang-Maropola)
