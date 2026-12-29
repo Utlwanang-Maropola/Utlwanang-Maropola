@@ -1,7 +1,7 @@
 # Hi, I'm Utlwanang Maropola
 
 <p align="center">
-  <img src="./github-developer.jpg" alt="Utlwanang - Software Developer" width="600" />
+  <img src="./github-developer.jpg" alt="Utlwanang - Software Developer" width="220" />
 </p>
 
 **Graduate Software Engineer | C# / .NET | Angular | SQL Server**
